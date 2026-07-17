@@ -4,6 +4,9 @@ A Java Swing desktop application to input and manage student grades, built as pa
 
 ![Java](https://img.shields.io/badge/Java-8%2B-orange) ![GUI](https://img.shields.io/badge/GUI-Swing-blue)
 
+<img width="959" height="563" alt="Screenshot 2026-07-17 144252" src="https://github.com/user-attachments/assets/a2eb0fac-a52d-4fe1-b12d-6dc4652d4f0b" />
+
+
 ## Features
 
 - **Add, update, delete, and search** student records
